@@ -418,7 +418,8 @@ if (!gotLock) {
       }
       await new Promise((resolve, reject) => {
         e.sender.print({ silent: false, printBackground: true }, (success, reason) => {
-          if (success || reason === "cancelled") resolve();
+          // closing the print dialog is not an error (this is how Electron reports it)
+          if (success || reason === "Print job canceled") resolve();
           else reject(new Error(`${t().printFailed}${reason ? ` (${reason})` : ""}`));
         });
       });

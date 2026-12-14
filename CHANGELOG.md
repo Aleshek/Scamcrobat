@@ -3,6 +3,13 @@
 What changed in each version of Scamcrobat. The newest version is at the top.
 The release notes on GitHub are taken from this file when a version is released.
 
+## 0.8.1 – 2026-12-14
+
+- Electron 45.7.0 with Chromium 156.0.8078.129 and later fixes taken over from Chromium, V8
+  and Skia (security update of the desktop app)
+- Cancelling the Windows print dialog no longer shows "Printing failed" (desktop)
+- Security updates of the tools that build the installer (they are not part of the app)
+
 ## 0.8.0 – 2026-11-19
 
 - **New version notice** (desktop): once a day the app asks GitHub for the number of the
